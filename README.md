@@ -46,7 +46,7 @@ There is no other speech in the 69 s cut.
 
 * ASR on the master (whisper large-v3, English): "Your pay has arrived. 3,728 yuan." / "3,621 yuan auto-repaid." / "163 yuan left."; no Chinese speech in 0–10 s.
 * Watermark score (mean brightness of the label core minus a ring around it) over all 2070 frames: max 18.9 (source: 26–101). The top-scoring frames and the 12.73 s join were looked at by eye: clean walls, no label, no flicker.
-* Untouched frames differ from the source only by the re-encode (about 2.2/255). Audio after 10.2 s is identical to the source (sample diff 0).
+* Untouched frames differ from the source only by the re-encode (about 2.2/255). In the mix before the AAC encode, audio after 10.2 s is identical to the source (sample diff 0); the shipped file is that mix encoded to AAC 160 kbit/s.
 * Full decode with ffmpeg: no errors.
 
 ## Note
